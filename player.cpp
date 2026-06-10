@@ -15,21 +15,23 @@ ShotStatus Player::Shot(Coordinate coord) {
     }
     Status result = cell.Shot();
     if (result == Status::DEAD) {
+        --num_ships_;
         return ShotStatus::DEAD;
     }
     return ShotStatus::WOUNDED;
 }
 
 bool Player::AmILose(){
-    for (const auto& ship : ships_) {
+    /*for (const auto& ship : ships_) {
         if (ship.GetStatus() != Status::DEAD) {
             return false;
         }
     }
-    return true;
+    return true;*/
+    return num_ships_ == 0;
 }
 
-bool Player::AddShip(Coordinate start, Coordinate end){
+bool Player::AddShip(Coordinate start, Coordinate end){//обсудить алгоритм
     if (start.x != end.x && start.y != end.y) {
         return false;
     }
