@@ -1,0 +1,151 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.44.35227 для x64
+      (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+      
+      CMakeCXXCompilerId.cpp
+      Microsoft (R) Incremental Linker Version 14.44.35227.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      /out:CMakeCXXCompilerId.exe 
+      CMakeCXXCompilerId.obj 
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
+      
+      The CXX compiler identification is MSVC, found in:
+        F:/Git/Ship_battle/sb/build/Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/3.30.5/CompilerIdCXX/CMakeCXXCompilerId.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:1243 (message)"
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Detecting CXX compiler /showIncludes prefix:
+        main.c
+        Примечание: включение файла:  F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\ShowIncludes\\foo.h
+        
+      Found prefix "Примечание: включение файла:  "
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "F:/Git/Ship_battle/sb/build/Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/CMakeScratch/TryCompile-1rjisw"
+      binary: "F:/Git/Ship_battle/sb/build/Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/CMakeScratch/TryCompile-1rjisw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/Git/Ship_battle/sb/build/Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/CMakeScratch/TryCompile-1rjisw'
+        
+        Run Build Command(s): F:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 jom -f Makefile /nologo cmTC_6d40e\\fast
+        jom: parallel job execution disabled for Makefile
+        	F:\\Qt\\Tools\\QtCreator\\bin\\jom\\jom.exe  -f CMakeFiles\\cmTC_6d40e.dir\\build.make /nologo -L CMakeFiles\\cmTC_6d40e.dir\\build
+        Building CXX object CMakeFiles/cmTC_6d40e.dir/CMakeCXXCompilerABI.cpp.obj
+        	F:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_cl_compile_depends --dep-file=CMakeFiles\\cmTC_6d40e.dir\\CMakeCXXCompilerABI.cpp.obj.d --working-dir=F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-1rjisw --filter-prefix="\xd1?\xa5?\xd1\xf7Ѭ\xd1\xe6\xa5?\xd1\xf8ѫ\xd1\xf7\xd1\xe6: \xd1\xfdѧѯ\xa5?\xa5?\xd1\xe6ѫ\xd1\xf7\xd1\xe6 \xa5?\xd1\xf8\xd1\xfbѯ\xd1\xf8:  " -- C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe @C:\\Users\\kir402\\AppData\\Local\\Temp\\CMakeCXXCompilerABI.cpp.obj.40804.0.jom
+        CMakeCXXCompilerABI.cpp
+        Примечание: включение файла:  F:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCompilerABI.h
+        Linking CXX executable cmTC_6d40e.exe
+        	F:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_6d40e.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests -- C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_6d40e.dir\\objects1.rsp @C:\\Users\\kir402\\AppData\\Local\\Temp\\cmTC_6d40e.exe.40804.390.jom
+        Visual Studio Incremental Link with embedded manifests
+        Create CMakeFiles\\cmTC_6d40e.dir/manifest.rc
+        Create empty: CMakeFiles\\cmTC_6d40e.dir/embed.manifest
+        RC Pass 1:
+        C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_6d40e.dir/manifest.res CMakeFiles\\cmTC_6d40e.dir/manifest.rc
+        LINK Pass 1:
+        C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_6d40e.dir\\objects1.rsp /out:cmTC_6d40e.exe /implib:cmTC_6d40e.lib /pdb:F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-1rjisw\\cmTC_6d40e.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_6d40e.dir/intermediate.manifest CMakeFiles\\cmTC_6d40e.dir/manifest.res
+        MT:
+        C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe /nologo /manifest CMakeFiles\\cmTC_6d40e.dir/intermediate.manifest /out:CMakeFiles\\cmTC_6d40e.dir/embed.manifest /notify_update
+        RC Pass 2:
+        C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_6d40e.dir/manifest.res CMakeFiles\\cmTC_6d40e.dir/manifest.rc
+        FINAL LINK:
+        C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_6d40e.dir\\objects1.rsp /out:cmTC_6d40e.exe /implib:cmTC_6d40e.lib /pdb:F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-1rjisw\\cmTC_6d40e.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_6d40e.dir/intermediate.manifest CMakeFiles\\cmTC_6d40e.dir/manifest.res
+        FINAL LINK: command "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_6d40e.dir\\objects1.rsp /out:cmTC_6d40e.exe /implib:cmTC_6d40e.lib /pdb:F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-1rjisw\\cmTC_6d40e.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_6d40e.dir/intermediate.manifest CMakeFiles\\cmTC_6d40e.dir/manifest.res" failed (exit code 1104) with the following output:
+        LINK : fatal error LNK1104: не удается открыть файл "cmTC_6d40e.exe"
+        jom: F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-1rjisw\\CMakeFiles\\cmTC_6d40e.dir\\build.make [cmTC_6d40e.exe] Error 2
+        jom: F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-1rjisw\\Makefile [cmTC_6d40e\\fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "F:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe"
+    directories:
+      source: "F:/Git/Ship_battle/sb/build/Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/CMakeScratch/TryCompile-8hzdaz"
+      binary: "F:/Git/Ship_battle/sb/build/Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/CMakeScratch/TryCompile-8hzdaz"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/Git/Ship_battle/sb/build/Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/CMakeScratch/TryCompile-8hzdaz'
+        
+        Run Build Command(s): F:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 jom -f Makefile /nologo cmTC_f9ecf\\fast
+        jom: parallel job execution disabled for Makefile
+        	F:\\Qt\\Tools\\QtCreator\\bin\\jom\\jom.exe  -f CMakeFiles\\cmTC_f9ecf.dir\\build.make /nologo -L CMakeFiles\\cmTC_f9ecf.dir\\build
+        Building CXX object CMakeFiles/cmTC_f9ecf.dir/testCXXCompiler.cxx.obj
+        	F:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_cl_compile_depends --dep-file=CMakeFiles\\cmTC_f9ecf.dir\\testCXXCompiler.cxx.obj.d --working-dir=F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-8hzdaz --filter-prefix="\xd1?\xa5?\xd1\xf7Ѭ\xd1\xe6\xa5?\xd1\xf8ѫ\xd1\xf7\xd1\xe6: \xd1\xfdѧѯ\xa5?\xa5?\xd1\xe6ѫ\xd1\xf7\xd1\xe6 \xa5?\xd1\xf8\xd1\xfbѯ\xd1\xf8:  " -- C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe @C:\\Users\\kir402\\AppData\\Local\\Temp\\testCXXCompiler.cxx.obj.38396.0.jom
+        testCXXCompiler.cxx
+        Linking CXX executable cmTC_f9ecf.exe
+        	F:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_f9ecf.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests -- C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_f9ecf.dir\\objects1.rsp @C:\\Users\\kir402\\AppData\\Local\\Temp\\cmTC_f9ecf.exe.38396.94.jom
+        Visual Studio Incremental Link with embedded manifests
+        Create CMakeFiles\\cmTC_f9ecf.dir/manifest.rc
+        Create empty: CMakeFiles\\cmTC_f9ecf.dir/embed.manifest
+        RC Pass 1:
+        C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_f9ecf.dir/manifest.res CMakeFiles\\cmTC_f9ecf.dir/manifest.rc
+        LINK Pass 1:
+        C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_f9ecf.dir\\objects1.rsp /out:cmTC_f9ecf.exe /implib:cmTC_f9ecf.lib /pdb:F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-8hzdaz\\cmTC_f9ecf.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_f9ecf.dir/intermediate.manifest CMakeFiles\\cmTC_f9ecf.dir/manifest.res
+        MT:
+        C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe /nologo /manifest CMakeFiles\\cmTC_f9ecf.dir/intermediate.manifest /out:CMakeFiles\\cmTC_f9ecf.dir/embed.manifest /notify_update
+        RC Pass 2:
+        C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_f9ecf.dir/manifest.res CMakeFiles\\cmTC_f9ecf.dir/manifest.rc
+        FINAL LINK:
+        C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_f9ecf.dir\\objects1.rsp /out:cmTC_f9ecf.exe /implib:cmTC_f9ecf.lib /pdb:F:\\Git\\Ship_battle\\sb\\build\\Desktop_Qt_6_11_0_MSVC2022_64bit-u041eu0442u043bu0430u0434u043au0430\\CMakeFiles\\CMakeScratch\\TryCompile-8hzdaz\\cmTC_f9ecf.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_f9ecf.dir/intermediate.manifest CMakeFiles\\cmTC_f9ecf.dir/manifest.res
+        
+      exitCode: 0
+...

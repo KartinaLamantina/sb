@@ -1,0 +1,14 @@
+cmake_minimum_required(VERSION 3.11)
+
+project(Ship_Battle CXX)
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(ship_battle main.cpp
+		session.cpp
+		session.h
+		player.cpp
+		player.h
+		cell.h
+		cell.cpp
+		manager.h
+		manager.cpp)

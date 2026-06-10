@@ -1,4 +1,3 @@
-#ifndef MANAGER_H
-#define MANAGER_H
+#pragma once
 
-#endif // MANAGER_H
+
