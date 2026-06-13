@@ -28,5 +28,10 @@ std::string SessionManager::AddSession(const std::string &player_name)
     return token;
 }
 
+SessionManager::session_it SessionManager::GetSessionByToken(std::string_view token)
+{
+    return maps_token_sessions_.at(token);
+}
+
 
 }//namespace Manager
