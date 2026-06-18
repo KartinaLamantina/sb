@@ -11,18 +11,30 @@
 
 
 namespace Manager {
+
+enum class ShotStatus{
+    UnknownToken,
+    AnotherPlayerMoveNow,
+    ExpectedShips,
+    RepeatedShot,
+    Miss,
+    Wounded,
+    Dead
+};
+
 class SessionManager{
 private:
     struct SessionForManager
     {
         std::mutex session_mt;
-        Session session;
+        Sessions::Session session;
     };
     using session_it = std::list<SessionForManager>::iterator;
 public:
     SessionManager(){};
     std::string AddSession(const std::string& player_name);
     session_it GetSessionByToken(std::string_view token);
+    ShotStatus Shot(const std::string& token, Players::Coordinate coord);
 private:
     std::shared_mutex mt_;
     std::list<SessionForManager> sessions_;

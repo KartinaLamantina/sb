@@ -1,11 +1,13 @@
 #include "player.h"
 
+namespace Players{
+
 ShotStatus Player::Shot(Coordinate coord) {
     auto it = my_field_.find(coord);
     if (it == my_field_.end()) {
         return ShotStatus::MISS;
     }
-    Cell& cell = it->second;
+    Cells::Cell& cell = it->second;
     if (cell.IsShot()) {
         return ShotStatus::REPEATED_HIT;
     }
@@ -13,8 +15,8 @@ ShotStatus Player::Shot(Coordinate coord) {
         cell.Shot();
         return ShotStatus::MISS;
     }
-    Status result = cell.Shot();
-    if (result == Status::DEAD) {
+    Cells::Status result = cell.Shot();
+    if (result == Cells::Status::DEAD) {
         --num_ships_;
         return ShotStatus::DEAD;
     }
@@ -46,11 +48,11 @@ bool Player::AddShip(Coordinate start, Coordinate end){//обсудить алг
                 return false;
             }
         }
-        ships_.emplace_back(length, length, Status::INTACT);
-        Ship* ship_ptr = &ships_.back();
+        ships_.emplace_back(length, length, Cells::Status::INTACT);
+        Cells::Ship* ship_ptr = &ships_.back();
         for (char y = y1; y <= y2; ++y) {
             Coordinate c{start.x, y};
-            my_field_[c] = Cell(ship_ptr);
+            my_field_[c] = Cells::Cell(ship_ptr);
         }
     } else {
         uint8_t x1 = std::min(start.x, end.x);
@@ -63,13 +65,15 @@ bool Player::AddShip(Coordinate start, Coordinate end){//обсудить алг
                 return false;
             }
         }
-        ships_.emplace_back(length, length, Status::INTACT);
-        Ship* ship_ptr = &ships_.back();
+        ships_.emplace_back(length, length, Cells::Status::INTACT);
+        Cells::Ship* ship_ptr = &ships_.back();
         for (uint8_t x = x1; x <= x2; ++x) {
             Coordinate c{x, start.y};
-            my_field_[c] = Cell(ship_ptr);
+            my_field_[c] = Cells::Cell(ship_ptr);
         }
     }
     ++num_ships_;
     return true;
 }
+
+}//namespace Players

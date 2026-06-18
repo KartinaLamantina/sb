@@ -2,6 +2,10 @@
 
 #include <cstdint>
 
+namespace Cells {
+
+
+
 enum class Status{
     INTACT = 0,
     WOUNDED = 1,
@@ -75,6 +79,6 @@ private:
 
 };
 
-
+}//namespace Cells
 
 

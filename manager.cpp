@@ -2,6 +2,13 @@
 
 namespace Manager{
 
+namespace utility {
+//ShotStatus GetShotStatus()
+
+}//namespace utility
+
+
+
 std::string SessionManager::AddSession(const std::string &player_name)
 {
     std::unique_lock<std::shared_mutex> mut(mt_);
@@ -11,7 +18,7 @@ std::string SessionManager::AddSession(const std::string &player_name)
     }
     for (auto& session: sessions_) {
         std::lock_guard guard(session.session_mt);
-        if (session.session.GetStatus() == SessionStatus::START) {
+        if (session.session.GetStatus() == Sessions::SessionStatus::START) {
             token = session.session.AddPlayer();
             //добавить статус ожидание кораблей
             break;
@@ -26,6 +33,20 @@ std::string SessionManager::AddSession(const std::string &player_name)
     }
     active_players_[player_name] = token;
     return token;
+}
+
+ShotStatus SessionManager::Shot(const std::string &token, Players::Coordinate coord)
+{
+    /*std::shared_lock<std::shared_mutex> sh_lock(mt_);
+    try {
+        auto session = GetSessionByToken(token);
+        std::lock_guard guard(session->session_mt);
+        auto status = session->session.Shot(token, coord);
+
+    } catch (...) {
+        return ShotStatus::UnknownToken;
+    }*/
+    return ShotStatus::UnknownToken;
 }
 
 SessionManager::session_it SessionManager::GetSessionByToken(std::string_view token)

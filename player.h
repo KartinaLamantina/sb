@@ -4,6 +4,10 @@
 #include <list>
 #include "cell.h"
 
+namespace Players{
+
+
+
 struct Coordinate{
     uint8_t x;
     char y;
@@ -41,7 +45,7 @@ public:
         opponent_field_[coord] = hit;
     }
 
-    std::unordered_map<Coordinate, Cell, CoordinateHash>& GetMyField(){
+    std::unordered_map<Coordinate, Cells::Cell, CoordinateHash>& GetMyField(){
         return my_field_;
     }
 
@@ -49,7 +53,7 @@ public:
         return opponent_field_;
     }
 
-    std::list<Ship>& GetShips(){
+    std::list<Cells::Ship>& GetShips(){
         return ships_;
     }
 
@@ -58,13 +62,13 @@ public:
     }
 
 private:
-    std::unordered_map<Coordinate, Cell, CoordinateHash> my_field_;
+    std::unordered_map<Coordinate, Cells::Cell, CoordinateHash> my_field_;
     std::unordered_map<Coordinate, bool, CoordinateHash> opponent_field_;
-    std::list<Ship> ships_;
+    std::list<Cells::Ship> ships_;
     uint8_t num_ships_;
 };
 
-
+}//namespace Players
 
 
 

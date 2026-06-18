@@ -1,5 +1,7 @@
 #include "session.h"
 
+namespace Sessions {
+
 std::string Session::GenerateToken() {
     static constexpr char hex[] = "0123456789abcdef";
     std::uniform_int_distribution<int> dist(0, 15);
@@ -11,7 +13,7 @@ std::string Session::GenerateToken() {
     return token;
 }
 
-Player* Session::FindPlayer(const std::string& token) {
+Players::Player* Session::FindPlayer(const std::string& token) {
     auto it = players_.find(token);
     if (it == players_.end()) {
         return nullptr;
@@ -19,7 +21,7 @@ Player* Session::FindPlayer(const std::string& token) {
     return &it->second;
 }
 
-const Player* Session::FindPlayer(const std::string& token) const {
+const Players::Player* Session::FindPlayer(const std::string& token) const {
     auto it = players_.find(token);
     if (it == players_.end()) {
         return nullptr;
@@ -32,7 +34,7 @@ std::string Session::AddPlayer() {
         return {};
     }
     std::string token = GenerateToken();
-    players_.emplace(token, Player());
+    players_.emplace(token, Players::Player());
     if (players_.size() == 1) {
         active_player_ = token;
         status_ = SessionStatus::START;
@@ -44,12 +46,12 @@ std::string Session::AddPlayer() {
 }
 
 
-ShotStatus Session::Shot(std::string token, Coordinate coord){
+Players::ShotStatus Session::Shot(std::string token, Players::Coordinate coord){
     if (status_ != SessionStatus::GAME) {
-        return ShotStatus::MISS;
+        return Players::ShotStatus::MISS;
     }
     if (token != active_player_) {
-        return ShotStatus::MISS;
+        return Players::ShotStatus::MISS;
     }
     std::string enemy_token;
     for (const auto& p : players_) {
@@ -58,17 +60,17 @@ ShotStatus Session::Shot(std::string token, Coordinate coord){
             break;
         }
     }
-    Player* enemy = FindPlayer(enemy_token);
+    Players::Player* enemy = FindPlayer(enemy_token);
     if (!enemy) {
-        return ShotStatus::MISS;
+        return Players::ShotStatus::MISS;
     }
-    ShotStatus result = enemy->Shot(coord);
-    bool hit = (result == ShotStatus::WOUNDED || result == ShotStatus::DEAD);
-    Player* attacker = FindPlayer(token);
-    if (!attacker) return ShotStatus::MISS;
+    Players::ShotStatus result = enemy->Shot(coord);
+    bool hit = (result == Players::ShotStatus::WOUNDED || result == Players::ShotStatus::DEAD);
+    Players::Player* attacker = FindPlayer(token);
+    if (!attacker) return Players::ShotStatus::MISS;
 
     attacker->AddMyShot(coord, hit);
-    if (result == ShotStatus::MISS) {
+    if (result == Players::ShotStatus::MISS) {
         active_player_ = enemy_token;
     }
     if (enemy->AmILose()) {
@@ -78,7 +80,7 @@ ShotStatus Session::Shot(std::string token, Coordinate coord){
 }
 
 
-bool Session::AddShip(std::string token, Coordinate start, Coordinate end){
+bool Session::AddShip(std::string token, Players::Coordinate start, Players::Coordinate end){
     auto it = players_.find(token);
     if (it == players_.end()) {
         return false;
@@ -86,28 +88,30 @@ bool Session::AddShip(std::string token, Coordinate start, Coordinate end){
     return it->second.AddShip(start, end);
 }
 
-std::unordered_map<Coordinate, Cell, CoordinateHash>* Session::GetMyField(const std::string& token) {
-    Player* player = FindPlayer(token);
+std::unordered_map<Players::Coordinate, Cells::Cell, Players::CoordinateHash>* Session::GetMyField(const std::string& token) {
+    Players::Player* player = FindPlayer(token);
     if (!player) {
         return nullptr;
     }
     return &player->GetMyField();
 }
 
-std::unordered_map<Coordinate, bool, CoordinateHash>* Session::GetOpponentField(const std::string& token){
+std::unordered_map<Players::Coordinate, bool, Players::CoordinateHash>* Session::GetOpponentField(const std::string& token){
     auto* player = FindPlayer(token);
     if (!player) return nullptr;
     return &player->GetOpponentField();
 }
 
-std::list<Ship>* Session::GetShips(const std::string& token){
+std::list<Cells::Ship>* Session::GetShips(const std::string& token){
     auto* player = FindPlayer(token);
     if (!player) return nullptr;
     return &player->GetShips();
 }
 
 uint8_t Session::GetNumShips(const std::string& token){
-    Player* player = FindPlayer(token);
+    Players::Player* player = FindPlayer(token);
         if (!player) return 0;
         return player->GetNumShips();
 }
+
+}//namespace Sessions

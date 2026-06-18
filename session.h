@@ -4,6 +4,8 @@
 #include <string>
 #include <random>
 
+namespace Sessions {
+
 
 enum class SessionStatus{
     START = 0,
@@ -22,25 +24,25 @@ public:
         return status_;
     }
 
-    ShotStatus Shot(std::string token, Coordinate coord);
+    Players::ShotStatus Shot(std::string token, Players::Coordinate coord);
 
 
-    bool AddShip(std::string token, Coordinate start, Coordinate end);
-    std::unordered_map<Coordinate, Cell, CoordinateHash>* GetMyField(const std::string& token);
+    bool AddShip(std::string token, Players::Coordinate start, Players::Coordinate end);
+    std::unordered_map<Players::Coordinate, Cells::Cell, Players::CoordinateHash>* GetMyField(const std::string& token);
 
-    std::unordered_map<Coordinate, bool, CoordinateHash>* GetOpponentField(const std::string& token);
+    std::unordered_map<Players::Coordinate, bool, Players::CoordinateHash>* GetOpponentField(const std::string& token);
 
-    std::list<Ship>* GetShips(const std::string& token);
+    std::list<Cells::Ship>* GetShips(const std::string& token);
 
     uint8_t GetNumShips(const std::string& token);
 private:
 
     std::string GenerateToken();
-    Player* FindPlayer(const std::string& token);
-    const Player* FindPlayer(const std::string& token) const;
+    Players::Player* FindPlayer(const std::string& token);
+    const Players::Player* FindPlayer(const std::string& token) const;
 
 private:
-    std::unordered_map<std::string, Player> players_;
+    std::unordered_map<std::string, Players::Player> players_;
     std::string active_player_;
     SessionStatus status_;
 
@@ -54,3 +56,5 @@ private:
         };
 
 };
+
+}//namespace Sessions

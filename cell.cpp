@@ -1,5 +1,7 @@
 #include "cell.h"
 
+namespace Cells{
+
 Status Cell::Shot() {
     if (is_shot_) {
         return ship_ ? ship_->GetStatus() : Status::INTACT;
@@ -10,3 +12,6 @@ Status Cell::Shot() {
     }
     return Status::INTACT;
 }
+
+
+}//namespace Cells
