@@ -19,7 +19,8 @@ enum class ShotStatus{
     RepeatedShot,
     Miss,
     Wounded,
-    Dead
+    Dead,
+    UnknowmStatus
 };
 
 class SessionManager{
