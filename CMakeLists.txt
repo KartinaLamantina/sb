@@ -16,4 +16,6 @@ add_executable(ship_battle main.cpp
 		start_game_manager.h
 		start_game_manager.cpp
 		game_manager.h
-		game_manager.cpp)
+		game_manager.cpp
+		game.h
+		game.cpp)
