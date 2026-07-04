@@ -1,4 +1,10 @@
+#pragma once
+
 #include <cstdint>
+
+namespace Cells {
+
+
 
 enum class Status{
     INTACT = 0,
@@ -73,6 +79,6 @@ private:
 
 };
 
-
+}//namespace Cells
 
 

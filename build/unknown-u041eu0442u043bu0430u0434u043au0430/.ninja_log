@@ -1,0 +1,7 @@
+# ninja log v6
+4	440	8028032408327257	CMakeFiles/ship_battle.dir/manager.cpp.obj	32c8f603579990dc
+16	113	8027937502484972	CMakeFiles/ship_battle.dir/cell.cpp.obj	43fa44e59f5bc049
+9	673	8028027631195924	CMakeFiles/ship_battle.dir/session.cpp.obj	4bd7f94b037577b1
+4	237	8027938113893674	CMakeFiles/ship_battle.dir/main.cpp.obj	c128534617536b12
+15	419	8028027631255929	CMakeFiles/ship_battle.dir/player.cpp.obj	1444a075721f5e6f
+441	631	8028032412691520	ship_battle.exe	c8937644b27ac610
